@@ -89,7 +89,7 @@ deps: bin/golangci-lint bin/cosign bin/licensei bin/goreleaser
 deps: ## Install dependencies
 
 # Dependency versions
-GOLANGCI_LINT_VERSION = 2.12.2
+GOLANGCI_LINT_VERSION = 2.16.0
 LICENSEI_VERSION = 0.9.0
 COSIGN_VERSION = 3.0.6
 GORELEASER_VERSION = 2.15.4
